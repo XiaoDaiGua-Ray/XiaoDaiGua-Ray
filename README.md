@@ -37,7 +37,7 @@
 ## 公开动态
 
 <!-- activity:start -->
-- `12.08` [FileMint](https://github.com/FileMintApp/FileMint/commits) 推送了更新
+- `12.11` [FileMint](https://github.com/FileMintApp/FileMint/commits) 推送了更新
 - `12.06` [Ray Template v6.0.4](https://github.com/XiaoDaiGua-Ray/ray-template/releases/tag/v6.0.4) 已发布
 - `12.03` [Ray Template](https://github.com/XiaoDaiGua-Ray/ray-template/commits) 推送了更新
 - `12.01` [Ray Template v6.0.3](https://github.com/XiaoDaiGua-Ray/ray-template/releases/tag/v6.0.3) 已发布
