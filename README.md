@@ -37,10 +37,10 @@
 ## 公开动态
 
 <!-- activity:start -->
+- `12.15` [Ray Template](https://github.com/XiaoDaiGua-Ray/ray-template/commits) 推送了更新
 - `12.14` [Ray Template v6.0.5](https://github.com/XiaoDaiGua-Ray/ray-template/releases/tag/v6.0.5) 已发布
-- `12.14` [FileMint v1.0.0](https://github.com/FileMintApp/FileMint/releases/tag/v1.0.0) 已发布
-- `12.13` [FileMint](https://github.com/FileMintApp/FileMint/commits) 推送了更新
-- `12.13` [Ray Template](https://github.com/XiaoDaiGua-Ray/ray-template/commits) 推送了更新
+- `12.14` [FileMint](https://github.com/FileMintApp/FileMint/commits) 推送了更新
+- `12.14` [FileMint Homebrew Tap](https://github.com/FileMintApp/homebrew-tap/commits) 推送了更新
 <!-- activity:end -->
 
 ### ✦ 28 天活动光轨
