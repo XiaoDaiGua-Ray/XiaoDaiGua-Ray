@@ -37,9 +37,9 @@
 ## 公开动态
 
 <!-- activity:start -->
+- `12.23` [FileMint](https://github.com/FileMintApp/FileMint/commits) 推送了更新
 - `12.21` [vue3-next-qrcode v4.2.0](https://github.com/XiaoDaiGua-Ray/vue3-next-qrcode/releases/tag/v4.2.0) 已发布
 - `12.21` [FileMint v1.0.1](https://github.com/FileMintApp/FileMint/releases/tag/v1.0.1) 已发布
-- `12.17` [FileMint](https://github.com/FileMintApp/FileMint/commits) 推送了更新
 - `12.15` [Ray Template](https://github.com/XiaoDaiGua-Ray/ray-template/commits) 推送了更新
 <!-- activity:end -->
 
