@@ -157,6 +157,9 @@ def render_trail(counts, start, today):
 def update_profile(pages, owner, today):
     readme_path = Path("README.md")
     readme = readme_path.read_text(encoding="utf-8")
+    if START not in readme and END not in readme:
+        return
+
     before, start_marker, rest = readme.partition(START)
     _, end_marker, after = rest.partition(END)
     if not start_marker or not end_marker or readme.count(START) != 1 or readme.count(END) != 1:
